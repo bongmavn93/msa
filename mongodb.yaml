@@ -53,7 +53,7 @@ spec:
       labels:
         name: mongo
     spec:
-      terminationGracePeriodSeconds: 10
+      terminationGracePeriodSeconds: 100
       containers:
       - name: mongo
         image: mongo
@@ -77,5 +77,6 @@ spec:
         resources:
           requests:
             storage: "1Gi"
+
 
 
